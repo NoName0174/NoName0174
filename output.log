@@ -1,0 +1,17 @@
+nohup: ignoring input
+Calculation times:
+   account data:        401.6343 ms
+   age calculation:       0.1294 ms
+   LOC (cached):        116.4310 s 
+Traceback (most recent call last):
+  File "/home/lapsa/repos/NoName0174/today.py", line 457, in <module>
+    star_data, star_time = perf_counter(graph_repos_stars, 'stars', ['OWNER'])
+                           ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/lapsa/repos/NoName0174/today.py", line 426, in perf_counter
+    funct_return = funct(*args)
+  File "/home/lapsa/repos/NoName0174/today.py", line 106, in graph_repos_stars
+    return stars_counter(request.json()['data']['user']['repositories']['edges'])
+  File "/home/lapsa/repos/NoName0174/today.py", line 316, in stars_counter
+    for node in data: total_stars += node['node']['stargazers']['totalCount']
+                                     ~~~~~~~~~~~~^^^^^^^^^^^^^^
+TypeError: 'NoneType' object is not subscriptable
