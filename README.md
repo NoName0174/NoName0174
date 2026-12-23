@@ -52,8 +52,6 @@
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="bash logo"  />
   <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/facebook/facebook-original.svg" height="40" alt="facebook logo"  />
-  <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firefox/firefox-original.svg" height="40" alt="firefox logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gimp/gimp-original.svg" height="40" alt="gimp logo"  />
@@ -67,24 +65,4 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="python logo"  />
   <img width="12" />
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-</div>
-
-###
-
-<!-- Dynamic stats -->
-<a href="https://github.com/NoName0174/NoName0174">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/NoName0174/NoName0174/main/dark_mode.svg">
-    <img alt="NoName0174's GitHub Profile README" src="https://raw.githubusercontent.com/NoName0174/NoName0174/main/light_mode.svg">
-  </picture>
-</a>
-
-###
-
-<!-- GitHub Actions badge for README updates -->
->>>>>>> 76c9fbf (Add dynamic stats setup)
-<div align="center">
-  <a href="https://github.com/NoName0174/NoName0174/actions">
-    <img src="https://img.shields.io/github/actions/workflow/status/NoName0174/NoName0174/build.yaml?branch=main&logo=github-actions&logoColor=white&label=" height="20" alt="GitHub Actions workflow" />
-  </a>
 </div>
